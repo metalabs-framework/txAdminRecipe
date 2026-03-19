@@ -29,30 +29,29 @@ tasks:
 
   ##
   ## Phase 3 — Meta Framework resources
-  ##   Update "meta-framework" to your actual GitHub org/user.
   ##
   - action: download_github
-    src: meta-framework/meta_lib
+    src: metalabs-framework/meta_lib
     dest: ./resources/[meta]/meta_lib
 
   - action: download_github
-    src: meta-framework/meta_core
+    src: metalabs-framework/meta_core
     dest: ./resources/[meta]/meta_core
 
   - action: download_github
-    src: meta-framework/meta_logic
+    src: metalabs-framework/meta_logic
     dest: ./resources/[meta]/meta_logic
 
   - action: download_github
-    src: meta-framework/meta_eco
+    src: metalabs-framework/meta_eco
     dest: ./resources/[meta]/meta_eco
 
   - action: download_github
-    src: meta-framework/meta_bridge_qb
+    src: metalabs-framework/meta_bridge_qb
     dest: ./resources/[meta]/meta_bridge_qb
 
   - action: download_github
-    src: meta-framework/meta_banking
+    src: metalabs-framework/meta_banking
     dest: ./resources/[meta]/meta_banking
 
   ##
